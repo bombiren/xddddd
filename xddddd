@@ -1,0 +1,68 @@
+
+/* Czcionka dla całej strony */
+* {
+    font-family: Tahoma;
+}
+
+/* Nagłówek i stopka */
+header, footer {
+    background-color: Maroon;
+    color: white;
+    padding: 10px;
+}
+
+/* Nagłówki */
+h1, h2, h3 {
+    text-align: center;
+}
+
+/* Główne bloki */
+main {
+    display: flex;
+}
+
+#lewy, #prawy {
+    width: 50%;
+    height: 500px;
+}
+
+/* Kolory sekcji */
+#lewy {
+    background-color: LightSalmon;
+}
+
+#prawy {
+    background-color: DarkSalmon;
+}
+
+/* Tabela */
+table {
+    width: 85%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+table, td, th {
+    border: 1px solid Maroon;
+}
+
+/* Lista numerowana */
+ol {
+    list-style-type: none;
+}
+
+/* Przyciski */
+button {
+    background-color: Maroon;
+    color: white;
+    margin-left: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+}
+
+/* Po najechaniu na przycisk */
+button:hover {
+    background-color: white;
+    color: Maroon;
+}
