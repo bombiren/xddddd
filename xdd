@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>ZGŁOSZENIA</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+
+<header>
+    <h1>Zgłoszenia wydarzeń</h1>
+</header>
+
+<main>
+
+    <section id="lewy">
+        <h2>Personel</h2>
+
+        <form action="index.php" method="post">
+
+            <input type="radio" name="opcja" value="policjant"
+            <?php
+            if (!isset($_POST["opcja"]) || $_POST["opcja"] == "policjant") {
+                echo "checked";
+            }
+            ?>>
+            Policjant
+
+            <input type="radio" name="opcja" value="ratownik"
+            <?php
+            if (isset($_POST["opcja"]) && $_POST["opcja"] == "ratownik") {
+                echo "checked";
+            }
+            ?>>
+            Ratownik
+
+            <button type="submit" name="pokaz">Pokaż</button>
+
+        </form>
+
+        <?php
+        require "skrypt1.php";
+        ?>
+
+    </section>
+
+    <section id="prawy">
+
+        <h2>Nowe zgłoszenie</h2>
+
+        <?php
+        require "skrypt2.php";
+        ?>
+
+        <form action="index.php" method="post">
+
+            <label for="id_personel">Wybierz z listy:</label>
+
+            <input type="number" id="id_personel"
+            name="id_personel" required>
+
+            <button type="submit" name="dodaj">
+                Dodaj zgłoszenie
+            </button>
+
+        </form>
+
+        <?php
+        if (isset($_POST["dodaj"])) {
+            require "skrypt3.php";
+        }
+        ?>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Stronę wykonał: 00000000000</p>
+</footer>
+
+</body>
+</html>
